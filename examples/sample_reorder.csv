@@ -1,0 +1,14 @@
+SKU,Product,Category,Stock On Hand,Units sold (90d),Units / day,Days of stock,Lead Time Days,Safety Days,Reorder point,Status,Suggested order qty,Order cost,Runs out on
+CAN-8-VAN,Vanilla Bourbon Soy Candle 8oz,Candles,140,353,7.84,18,21,7,220,URGENT,792,5702.4,2027-01-08
+CAN-14-VAN,Vanilla Bourbon 3-Wick Candle 14oz,Candles,210,158,3.51,60,28,7,123,OK,0,0.0,2027-02-19
+SET-DISC,Discovery Set (4 Mini Candles),Gift Sets,320,212,4.71,68,21,7,132,OK,0,0.0,2027-02-27
+DIF-SEA,Sea Salt Reed Diffuser,Diffusers,230,129,2.87,80,30,7,107,OK,0,0.0,2027-03-12
+CAN-8-CED,Cedar & Smoke Soy Candle 8oz,Candles,410,202,4.49,91,21,7,126,OK,0,0.0,2027-03-23
+DIF-FIG,Black Fig Reed Diffuser,Diffusers,175,86,1.91,92,30,7,71,OK,0,0.0,2027-03-23
+SET-DUO,Gift Duo (Candle + Diffuser),Gift Sets,150,72,1.6,94,28,7,56,OK,0,0.0,2027-03-25
+CAN-14-CED,Cedar & Smoke 3-Wick Candle 14oz,Candles,190,88,1.96,97,28,7,69,OK,0,0.0,2027-03-29
+CAN-8-CIT,Citrus Grove Soy Candle 8oz,Candles,260,120,2.67,98,21,7,75,OK,0,0.0,2027-03-29
+CAN-8-LAV,Lavender Fields Soy Candle 8oz,Candles,380,171,3.8,100,21,7,107,OK,0,0.0,2027-04-01
+ACC-MATCH,Matches Jar,Accessories,640,177,3.93,163,45,10,217,OK,0,0.0,2027-06-02
+ACC-TRIM,Wick Trimmer,Accessories,520,124,2.76,189,45,10,152,OK,0,0.0,2027-06-28
+ACC-WARM,Ceramic Candle Warmer,Accessories,530,23,0.51,1037,60,10,36,OVERSTOCK,0,0.0,2029-10-23
